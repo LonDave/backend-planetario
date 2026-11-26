@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il programma</title>
+    <link rel="stylesheet" href="/stile.css">
+</head>
+<body>
+    <h1>Il programma</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Titolo</th>
+                <th>Relatore</th>
+                <th>Pubblico</th>
+                <th>Posti liberi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% spettacoli.forEach((s) => { %>
+                <tr>
+                    <td><%= s.titolo %></td>
+                    <td><%= s.relatore %></td>
+                    <td><%= s.pubblico %></td>
+                    <td><%= s.posti_liberi > 0 ? s.posti_liberi : "esaurito" %></td>
+                </tr>
+            <% }) %>
+        </tbody>
+    </table>
+</body>
+</html>

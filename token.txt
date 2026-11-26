@@ -1,0 +1,13 @@
+
+Planetario Orione: i token JWT per le prove.
+Si mandano nell'header   Authorization: Bearer <token>
+Firmati con JWT_SECRET=orione-segreto-di-prova-2026 (HS256), valgono fino al 2030.
+
+Sofia Ricci (visitatore, id 1)
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInJ1b2xvIjoidmlzaXRhdG9yZSIsImlhdCI6MTc5NTU2NDgwMCwiZXhwIjoxODkzNDU2MDAwfQ.rHmEKJTVEIacIj9ImWoDnNP6NtAgUuFnalSNahjl-oE
+
+Luca Esposito (visitatore, id 2)
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsInJ1b2xvIjoidmlzaXRhdG9yZSIsImlhdCI6MTc5NTU2NDgwMCwiZXhwIjoxODkzNDU2MDAwfQ.akALkEUdWf_xjcnsmU9OX5-JZzc-dAUQvBTb8Kp8N7c
+
+Biglietteria (operatore, id 5)
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjUsInJ1b2xvIjoib3BlcmF0b3JlIiwiaWF0IjoxNzk1NTY0ODAwLCJleHAiOjE4OTM0NTYwMDB9.gG9h4GGRI1ihxdvIaq1b1F7mCxmvRArQmfhKeGZ8ebI
