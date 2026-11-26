@@ -1,5 +1,5 @@
 {
-  "name": "esame-nodejs-davide-longo",
+  "name": "planetario",
   "version": "1.0.0",
   "main": "server.js",
   "type": "commonjs",
@@ -8,7 +8,7 @@
     "start": "node server.js"
   },
   "keywords": [],
-  "author": "Davide Longo",
+  "author": "LonDave",
   "license": "ISC",
   "description": "",
   "dependencies": {
