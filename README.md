@@ -1,6 +1,6 @@
-# Verifica — Planetario Orione
+# Planetario Orione
 
-Il Planetario Orione vuole un piccolo backend: un'**API REST** per gli spettacoli e le prenotazioni, protetta con i **token JWT**, e una **pagina web** pubblica con il programma. Il vostro progetto verrà provato con dei **test automatici**: rispettate **alla lettera** percorsi, nomi dei campi, status code e testi indicati qui sotto.
+Il Planetario Orione vuole un piccolo backend: un'**API REST** per gli spettacoli e le prenotazioni, protetta con i **token JWT**, e una **pagina web** pubblica con il programma. 
 
 ---
 
@@ -101,16 +101,6 @@ Gli utenti sono solo quelli di `seme.sql`: non ci sono registrazione e login. Ch
 
 - `GET /`: titolo "Il programma" e una tabella con **tutti** gli spettacoli ordinati per titolo: titolo, relatore, pubblico e posti liberi, oppure il testo `esaurito` quando non ce ne sono.
 - Un foglio di stile `public/stile.css`, servito all'indirizzo `/stile.css` e collegato nella pagina.
-
----
-
-## 6. Consegna
-
-- Uno zip della cartella del progetto chiamato `cognome-nome.zip`, **senza** `node_modules` e senza il file del database.
-- Dentro: `package.json` (con le dipendenze e lo script `start`), `.env.example` e tutto il codice.
-- Prima di consegnare, provate: estraete lo zip in una cartella nuova, `npm install`, `npm start`.
-
-> **Consiglio:** procedete in quest'ordine. Prima il server che parte con il database, poi gli spettacoli in lettura, poi il middleware del token e gli spettacoli in scrittura, poi le prenotazioni e infine la pagina. Provate ogni rotta mentre la scrivete (Bruno, REST Client o curl): un server che non parte non si può provare.
 
 ---
 
